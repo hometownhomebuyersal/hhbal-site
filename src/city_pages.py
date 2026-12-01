@@ -94,7 +94,7 @@ def business_schema(area):
     if area.get("name") != "Alabama":
         served.append({"@type": "State", "name": "Alabama"})
     return {
-        "@type": ["RealEstateAgent", "LocalBusiness"],
+        "@type": ["Organization", "LocalBusiness", "RealEstateAgent"],
         "@id": SITE + "/#business",
         "name": "Hometown Home Buyers LLC",
         "url": SITE,
